@@ -35,7 +35,7 @@ The auditor checks the [rational certificate](artifacts/G4.json), including 8,56
 
 ## Records and versions
 
-- GitHub preprint, v1.0.1, 2026-12-23. The PDF is identical to the prepared v2 deposit manuscript.
+- [Zenodo preprint, DOI: 10.5281/zenodo.25550050](https://doi.org/10.5281/zenodo.25550050) · Preferred paper record. The repository PDF matches the deposited file.
 
 ## Citation
 
