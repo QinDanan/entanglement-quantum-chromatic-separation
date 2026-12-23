@@ -1,0 +1,9 @@
+PASS G4: 515 vertices, 2141 edges, 83 effects, denominator 36
+PASS 8564 zero products, PSD, normalization, classical 5-coloring
+PASS independent reconstruction of all vertices, edges, and all 321 4-cliques (no 5-clique)
+PASS k=4 n=515 m=2141 variables=40 triples=30 projective_rows=514
+PASS k=4 n=752 m=3128 variables=59 triples=39 projective_rows=751
+PASS k=4 n=752 m=3128 variables=59 triples=39 projective_rows=752
+PASS k=4 n=802 m=3343 variables=63 triples=41 projective_rows=801
+PASS k=5 n=516 m=2656 variables=40 triples=30 projective_rows=515
+PASS k=8 n=519 m=4207 variables=40 triples=30 projective_rows=518

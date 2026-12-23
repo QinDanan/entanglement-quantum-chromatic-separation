@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, certificate, or verification code, please cite it as below."
+type: software
+title: "Strict Separation of Entanglement-Assisted and Quantum Chromatic Numbers: Manuscript, Certificate, and Verification Suite"
+version: 1.0.1
+date-released: "2026-12-23"
+license: MIT
+authors:
+  - family-names: Cao
+    given-names: Sen
+keywords:
+  - entanglement-assisted chromatic number
+  - quantum chromatic number
+  - zero-error source coding
+  - non-projective POVM
+  - Mermin-Peres magic square
+  - commuting-operator strategies
+  - undecidability
+preferred-citation:
+  type: article
+  title: "Strict Separation of Entanglement-Assisted and Quantum Chromatic Numbers"
+  authors:
+    - family-names: Cao
+      given-names: Sen
+  year: 2026
+  month: 12
+repository-code: https://github.com/QinDanan/entanglement-quantum-chromatic-separation
